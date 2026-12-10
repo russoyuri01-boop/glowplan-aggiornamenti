@@ -1,10 +1,12 @@
 {
-  "versionCode": 7,
+  "versionCode": 8,
   "versionName": "1.6",
   "url": "https://russoyuri01-boop.github.io/glowplan-aggiornamenti/glowplan-1.6.apk",
-  "sizeBytes": 9916100,
-  "sha256": "7e7ba976b597a413f5b99dc7a34db9db00425d0efaf2c0897d024048890d53db",
+  "sizeBytes": 9932484,
+  "sha256": "f5cc717554b49b3f0c3e1f132b95db19183d12cb4b9c4d23d0524a686d0eb979",
   "notes": [
-    "Cosa c'è di nuovo"
+    "Nuova scheda Aggiornamenti in Impostazioni",
+    "Pulsante Controlla aggiornamenti e controllo automatico ogni ora",
+    "Prima dell'installazione: proposta di backup e conferma con PIN o impronta"
   ]
 }
