@@ -1,11 +1,10 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "url": "https://russoyuri01-boop.github.io/glowplan-aggiornamenti/glowplan-1.5.apk",
+  "versionCode": 7,
+  "versionName": "1.6",
+  "url": "https://russoyuri01-boop.github.io/glowplan-aggiornamenti/glowplan-1.6.apk",
   "sizeBytes": 9916100,
-  "sha256": "fab773960817d869b7cce9f086f75713416a683292ef64407033987021422485",
+  "sha256": "7e7ba976b597a413f5b99dc7a34db9db00425d0efaf2c0897d024048890d53db",
   "notes": [
-    "Correzione: l'app non si apriva su alcuni tablet",
-    "Aggiornamenti da internet, senza cavo"
+    "Cosa c'è di nuovo"
   ]
 }
