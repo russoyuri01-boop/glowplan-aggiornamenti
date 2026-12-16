@@ -1,10 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "2.1",
-  "url": "https://russoyuri01-boop.github.io/glowplan-aggiornamenti/glowplan-2.1.apk",
-  "sizeBytes": 9932488,
-  "sha256": "9f80cbc7bb49e74680c8d1be7dd486d98c959a2802155f87d8c90bb4e6434f7c",
-  "notes": [
-    "sistemazione calendario"
-  ]
+  "versionCode": 14,
+  "versionName": "2.2",
+  "url": "https://russoyuri01-boop.github.io/glowplan-aggiornamenti/glowplan-2.2.apk",
+  "sizeBytes": 3009993,
+  "sha256": "6d0db916be646f64393c9794ee41e5f7b358fc3698bc337b8e67d0832a79478c",
+  "notes": []
 }
