@@ -1,8 +1,10 @@
 {
-  "versionCode": 17,
-  "versionName": "2.5",
-  "url": "https://russoyuri01-boop.github.io/glowplan-aggiornamenti/glowplan-2.5.apk",
-  "sizeBytes": 5540281,
-  "sha256": "1c48ef0394f802d7396bd7f1b032b062688145ec5935c205860e734075b10a1c",
-  "notes": []
+  "versionCode": 19,
+  "versionName": "2.7",
+  "url": "https://russoyuri01-boop.github.io/glowplan-aggiornamenti/glowplan-2.7.apk",
+  "sizeBytes": 5556665,
+  "sha256": "7a24ea18343c357f35967e3c3aab560e95d9e43653cef0609373f607c70530cb",
+  "notes": [
+    "modalità parrucchire"
+  ]
 }
