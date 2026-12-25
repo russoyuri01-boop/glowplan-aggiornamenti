@@ -1,10 +1,12 @@
 {
-  "versionCode": 19,
-  "versionName": "2.7",
-  "url": "https://russoyuri01-boop.github.io/glowplan-aggiornamenti/glowplan-2.7.apk",
-  "sizeBytes": 5556665,
-  "sha256": "7a24ea18343c357f35967e3c3aab560e95d9e43653cef0609373f607c70530cb",
+  "versionCode": 22,
+  "versionName": "2.9",
+  "url": "https://russoyuri01-boop.github.io/glowplan-aggiornamenti/glowplan-2.9.apk",
+  "sizeBytes": 5556669,
+  "sha256": "9ea585d35d170c905af5ffbe227eae55d0fa38d19844b49d83116f6657e6c726",
   "notes": [
-    "modalità parrucchire"
+    "Aggiornamento dall'app sistemato: controllo online e installazione",
+    "Appuntamenti: l'incasso resta dopo la modifica",
+    "Agenda: giorno con orari corti senza blocchi"
   ]
 }
