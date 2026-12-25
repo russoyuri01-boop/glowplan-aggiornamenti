@@ -1,12 +1,10 @@
 {
-  "versionCode": 22,
-  "versionName": "2.9",
-  "url": "https://russoyuri01-boop.github.io/glowplan-aggiornamenti/glowplan-2.9.apk",
+  "versionCode": 23,
+  "versionName": "3.0",
+  "url": "https://russoyuri01-boop.github.io/glowplan-aggiornamenti/glowplan-3.0.apk",
   "sizeBytes": 5556669,
-  "sha256": "9ea585d35d170c905af5ffbe227eae55d0fa38d19844b49d83116f6657e6c726",
+  "sha256": "9668d1cf659623e165a39b216eab93998de53d437c3c271a2d27c5555642e62e",
   "notes": [
-    "Aggiornamento dall'app sistemato: controllo online e installazione",
-    "Appuntamenti: l'incasso resta dopo la modifica",
-    "Agenda: giorno con orari corti senza blocchi"
+    "modifica di alcuni errori"
   ]
 }
