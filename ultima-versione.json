@@ -1,10 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "3.1",
-  "url": "https://russoyuri01-boop.github.io/glowplan-aggiornamenti/glowplan-3.1.apk",
-  "sizeBytes": 5573053,
-  "sha256": "cc5bc079facb4ca68a23d56b4a7160d517b8de1443e456b7504b328e7c477a6e",
-  "notes": [
-    "modifica di alcuni errori"
-  ]
+  "versionCode": 26,
+  "versionName": "3.3",
+  "url": "https://russoyuri01-boop.github.io/glowplan-aggiornamenti/glowplan-3.3.apk",
+  "sizeBytes": 5569709,
+  "sha256": "9bf496f18949a7b5371329330d63392055fe8c6581e00083ce3b7206b763f410",
+  "notes": []
 }
